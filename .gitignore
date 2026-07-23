@@ -1,0 +1,17 @@
+# Claude Code local settings & internal tooling (machine-specific, not part of the project)
+.claude/settings.local.json
+.agents/
+skills-lock.json
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor/IDE
+.vscode/
+.idea/
+
+# Temp/scratch files
+*.tmp
+*.log
